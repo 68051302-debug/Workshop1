@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baylo – HG 1/144 Gundam Aerial</title>
+<meta name="description" content="HG 1/144 Gundam Aerial snap-fit model kit with beam rifle and shield. No glue, no paint. Shipped across Thailand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --black:#000;--ink:#1d1d1f;--mute:#6e6e73;--soft:#86868b;--light:#f5f5f7;--line:#d2d2d7;
+  --blue:#0071e3;--blue-h:#0077ed;--link:#2997ff;--red:#e3243b;--gold:#f5c400;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:52px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.47 var(--font);letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.03em;line-height:1.07}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:50;height:52px;background:rgba(22,22,23,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .in{max-width:1024px;margin:0 auto;height:100%;display:flex;align-items:center;gap:28px;padding:0 22px}
+.brand{color:#f5f5f7;font-weight:700;font-size:19px;text-decoration:none;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.brand i{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--red));display:block}
+.links{display:flex;gap:26px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:rgba(245,245,247,.72);text-decoration:none;font-size:13px;white-space:nowrap;transition:color .2s}
+.links a:hover,.links a.on{color:#fff}
+.nav .buy{background:var(--blue);color:#fff;text-decoration:none;font-size:12px;font-weight:500;padding:5px 13px;border-radius:99px;white-space:nowrap}
+.nav .buy:hover{background:var(--blue-h)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
+
+/* ---------- Shared ---------- */
+section{padding:120px 22px}
+.w{max-width:980px;margin:0 auto}
+.c{text-align:center}
+.eyebrow{font-size:21px;font-weight:600;margin:0 0 8px}
+.h2{font-size:clamp(40px,7vw,80px);margin-bottom:18px}
+.lead{font-size:clamp(19px,2.4vw,24px);font-weight:500;color:var(--mute);max-width:640px;margin:0 auto;line-height:1.4}
+.dark{background:var(--black);color:#f5f5f7}
+.dark .lead{color:var(--soft)}
+.grey{background:var(--light)}
+.pill{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 24px;border-radius:99px;font-size:17px;font-weight:500;transition:background .2s,transform .2s}
+.pill:hover{background:var(--blue-h);transform:scale(1.03)}
+.more{color:var(--link);text-decoration:none;font-size:17px}
+.more:hover{text-decoration:underline}
+.more::after{content:" ›"}
+.ctas{display:flex;gap:28px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:28px}
+.grad{background:linear-gradient(90deg,#2997ff 0%,#a259ff 45%,#ff3b5c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fine{font-size:12px;color:var(--soft);margin-top:24px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ---------- 1 Hero ---------- */
+.hero{padding:90px 22px 0;overflow:hidden;text-align:center}
+.hero .new{color:#f56300;font-size:17px;font-weight:600;margin:0 0 6px}
+.hero h1{font-size:clamp(56px,11vw,120px);letter-spacing:-.045em}
+.hero .tag{font-size:clamp(24px,3.6vw,40px);font-weight:600;margin:10px 0 0;letter-spacing:-.03em}
+.hero .price{color:var(--soft);font-size:19px;margin:14px 0 0}
+.stage{position:relative;max-width:420px;margin:60px auto 0;padding-bottom:90px}
+.stage::before{content:"";position:absolute;inset:-15% -30% 10%;background:radial-gradient(closest-side,rgba(41,151,255,.45),rgba(162,89,255,.18) 55%,transparent 75%);filter:blur(30px);z-index:0}
+.stage img{position:relative;z-index:1;width:100%;max-width:340px;height:auto;margin:0 auto;background:#fff;border-radius:32px;padding:28px;box-shadow:0 20px 80px rgba(41,151,255,.3)}
+.hero-bottom{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent)}
+
+/* ---------- 2 Details ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:70px 0 0}
+.stat{background:#fff;border-radius:28px;padding:36px 24px;text-align:center}
+.stat b{display:block;font-size:clamp(44px,5vw,64px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.stat span{display:block;margin-top:10px;color:var(--mute);font-size:15px}
+.specs{background:#fff;border-radius:28px;margin-top:20px;padding:12px 36px}
+.row{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid #e8e8ed}
+.row:last-child{border:0}
+.row dt{font-weight:600}.row dd{margin:0;color:var(--mute)}
+dl{margin:0}
+
+/* ---------- 3 Pros (bento) ---------- */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:70px;text-align:left}
+.tile{background:#161617;border-radius:28px;padding:40px 34px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.tile h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.tile p{margin:0;color:var(--soft)}
+.tile .ic{position:absolute;top:32px;left:34px;font-size:40px;line-height:1}
+.t-a{grid-column:span 4;background:linear-gradient(140deg,#0b2a5b,#161617 70%)}
+.t-b{grid-column:span 2}
+.t-c{grid-column:span 2}
+.t-d{grid-column:span 2}
+.t-e{grid-column:span 2;background:linear-gradient(160deg,#4a0f1a,#161617 70%)}
+
+/* ---------- 4 Cons ---------- */
+.cons{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:60px;border-top:1px solid var(--line);text-align:left}
+.con{padding:32px 32px 32px 0;border-bottom:1px solid var(--line)}
+.con:nth-child(even){padding:32px 0 32px 32px;border-left:1px solid var(--line)}
+.con h3{font-size:24px;margin-bottom:8px}
+.con p{margin:0;color:var(--mute)}
+
+/* ---------- 5 Review ---------- */
+.stars-big{font-size:clamp(64px,10vw,110px);font-weight:800;letter-spacing:-.05em;line-height:1;margin-top:40px}
+.stars{color:var(--gold);letter-spacing:4px;font-size:22px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:60px;text-align:left}
+.q{background:#fff;border-radius:28px;padding:36px 30px;display:flex;flex-direction:column;gap:18px}
+.q p{margin:0;font-size:21px;font-weight:600;line-height:1.35;letter-spacing:-.025em}
+.q small{color:var(--soft);margin-top:auto}
+
+/* ---------- 6 Buy ---------- */
+.steps{list-style:none;padding:0;margin:70px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;counter-reset:s;text-align:left}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:18px;font-size:16px;color:var(--mute)}
+.steps li::before{content:"0" counter(s);display:block;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.steps strong{display:block;color:var(--ink);font-size:19px;margin-bottom:6px;letter-spacing:-.02em}
+.card{margin:80px auto 0;max-width:560px;background:var(--light);border-radius:32px;padding:48px 40px;text-align:center}
+.card .p{font-size:56px;font-weight:800;letter-spacing:-.05em;margin:6px 0 4px}
+.card .s{color:var(--mute);margin:0 0 26px}
+
+/* ---------- 7 Contact ---------- */
+.contacts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;text-align:left}
+.ct{background:#161617;border-radius:24px;padding:28px 26px;text-decoration:none;transition:background .2s,transform .2s;display:block}
+a.ct:hover{background:#232326;transform:translateY(-3px)}
+.ct span{display:block;color:var(--soft);font-size:14px;margin-bottom:6px}
+.ct b{font-size:19px;font-weight:600;letter-spacing:-.02em}
+
+footer{background:var(--light);color:var(--mute);font-size:12px;padding:22px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:16px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px){
+  section{padding:90px 20px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:1fr}
+  .bento .tile{grid-column:auto;min-height:220px}
+  .quotes,.contacts{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:600px){
+  .nav .in{gap:16px}
+  .links{gap:18px}
+  .nav .buy{display:none}
+  .row{grid-template-columns:1fr;gap:2px}
+  .specs{padding:8px 24px}
+  .cons{grid-template-columns:1fr}
+  .con,.con:nth-child(even){padding:26px 0;border-left:0}
+  .quotes,.contacts{grid-template-columns:1fr}
+  .stat{padding:28px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .pill:hover,a.ct:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <div class="in">
+    <a class="brand" href="#image"><i></i>Baylo</a>
+    <div class="links">
+      <a href="#image">Image</a>
+      <a href="#details">Details</a>
+      <a href="#pros">Pros</a>
+      <a href="#cons">Cons</a>
+      <a href="#review">Review</a>
+      <a href="#buy">Buy</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="buy" href="#buy">Buy</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- 1 · Product image -->
+<section class="hero dark" id="image">
+  <p class="new rv">New</p>
+  <h1 class="rv d1">Gundam <span class="grad">Aerial</span></h1>
+  <p class="tag rv d2">High Grade. High flight.</p>
+  <p class="price rv d2">From ฿590</p>
+  <div class="ctas rv d3">
+    <a class="pill" href="#buy">Buy</a>
+    <a class="more" href="#details">Learn more</a>
+  </div>
+  <div class="stage rv d3">
+    <img alt="White and blue Gundam model kit holding a rifle and a large shield" src="gundam.png" width="211" height="273">
+  </div>
+</section>
+<div class="hero-bottom dark"></div>
+
+<!-- 2 · Details -->
+<section class="grey" id="details">
+  <div class="w c">
+    <p class="eyebrow rv">Details</p>
+    <h2 class="h2 rv">Every part, <br>made to snap.</h2>
+    <p class="lead rv">The white-and-blue hero suit in a High Grade 1/144 kit. Parts come molded in color and snap together by hand. No glue, no paint.</p>
+
+    <div class="stats">
+      <div class="stat rv"><b>13<small style="font-size:.45em">cm</small></b><span>Tall on your desk</span></div>
+      <div class="stat rv d1"><b>1/144</b><span>Scale</span></div>
+      <div class="stat rv d2"><b>0</b><span>Glue or paint needed</span></div>
+      <div class="stat rv d3"><b>HG</b><span>High Grade</span></div>
+    </div>
+
+    <dl class="specs rv" style="text-align:left">
+      <div class="row"><dt>Product</dt><dd>HG 1/144 Gundam Aerial model kit</dd></div>
+      <div class="row"><dt>Grade</dt><dd>HG (High Grade), good for beginners</dd></div>
+      <div class="row"><dt>Size</dt><dd>About 13 cm tall when built</dd></div>
+      <div class="row"><dt>In the box</dt><dd>Color-molded runners, beam rifle, large shield, beam sabers, sticker sheet, instructions</dd></div>
+      <div class="row"><dt>Build time</dt><dd>About 2 to 3 hours</dd></div>
+      <div class="row"><dt>Tools</dt><dd>None needed. A nipper gives cleaner cuts.</dd></div>
+      <div class="row"><dt>Availability</dt><dd>In stock, ships from Thailand</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 3 · Pros -->
+<section class="dark" id="pros">
+  <div class="w c">
+    <p class="eyebrow rv" style="color:var(--soft)">Pros</p>
+    <h2 class="h2 rv">Why you'll <span class="grad">love it.</span></h2>
+    <p class="lead rv">A sharp-looking suit with real detail, in a kit you can finish in one evening.</p>
+
+    <div class="bento">
+      <div class="tile t-a rv"><span class="ic">⚡</span><h3>Looks great out of the box.</h3><p>Parts are molded in white, blue and yellow, so it looks right without paint or glue.</p></div>
+      <div class="tile t-b rv d1"><span class="ic">🛡️</span><h3>Big shield.</h3><p>The oversized shield and long beam rifle make it stand out on any shelf.</p></div>
+      <div class="tile t-c rv"><span class="ic">💰</span><h3>Great value.</h3><p>High Grade detail at a friendly price.</p></div>
+      <div class="tile t-d rv d1"><span class="ic">🎁</span><h3>The perfect gift.</h3><p>Great for fans of the series and for first-time builders.</p></div>
+      <div class="tile t-e rv d2"><span class="ic">📸</span><h3>Strike a pose.</h3><p>Posable arms and legs hold the rifle and shield for action shots.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Cons -->
+<section id="cons">
+  <div class="w c">
+    <p class="eyebrow rv" style="color:var(--mute)">Cons</p>
+    <h2 class="h2 rv">Good to know.</h2>
+    <p class="lead rv">No kit is perfect. Here is what to expect before you order.</p>
+
+    <div class="cons">
+      <div class="con rv"><h3>Small parts.</h3><p>Not for children under 8. Keep parts away from pets.</p></div>
+      <div class="con rv d1"><h3>Some stickers.</h3><p>A few small colors come from stickers. Panel lining makes it look sharper.</p></div>
+      <div class="con rv"><h3>Nipper not included.</h3><p>You can twist parts off by hand, but a nipper gives cleaner cuts.</p></div>
+      <div class="con rv d1"><h3>Sells out fast.</h3><p>Aerial is a popular kit. Message us to reserve one.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Review -->
+<section class="grey" id="review">
+  <div class="w c">
+    <p class="eyebrow rv">Review</p>
+    <h2 class="h2 rv">Builders agree.</h2>
+    <div class="stars-big rv">4.9</div>
+    <div class="stars rv" aria-label="5 out of 5 stars">★★★★★</div>
+
+    <div class="quotes">
+      <div class="q rv"><span class="stars" aria-hidden="true">★★★★★</span><p>“My first HG kit. Built it in one evening and the shield looks amazing.”</p><small>Sample review</small></div>
+      <div class="q rv d1"><span class="stars" aria-hidden="true">★★★★★</span><p>“Safe packaging and quick delivery. Already ordering the next one.”</p><small>Sample review</small></div>
+      <div class="q rv d2"><span class="stars" aria-hidden="true">★★★★☆</span><p>“Easy to pose with the rifle. A great gift for my friend.”</p><small>Sample review</small></div>
+    </div>
+    <p class="fine">Sample reviews and rating. Replace with real customer reviews.</p>
+  </div>
+</section>
+
+<!-- 6 · How to buy -->
+<section id="buy">
+  <div class="w c">
+    <p class="eyebrow rv" style="color:var(--mute)">Buy</p>
+    <h2 class="h2 rv">Yours in <span class="grad">five steps.</span></h2>
+    <p class="lead rv">Order through LINE. We reply fast and ship the same or next day.</p>
+
+    <ol class="steps">
+      <li class="rv"><strong>Message us</strong>Pick your kit and send us a message on LINE.</li>
+      <li class="rv d1"><strong>Confirm</strong>We confirm stock, price and shipping.</li>
+      <li class="rv d2"><strong>Pay</strong>PromptPay or bank transfer. Send us the slip.</li>
+      <li class="rv d3"><strong>Ship</strong>We pack it safely and ship it out.</li>
+      <li class="rv d3"><strong>Build</strong>Build it, snap a photo and tag us.</li>
+    </ol>
+
+    <div class="card rv">
+      <p style="margin:0;color:var(--mute)">HG 1/144 Gundam Aerial</p>
+      <p class="p">฿590</p>
+      <p class="s">Free gift wrap. Ships across Thailand.</p>
+      <a class="pill" href="#contact">Order on LINE</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Contact -->
+<section class="dark" id="contact">
+  <div class="w c">
+    <p class="eyebrow rv" style="color:var(--soft)">Contact</p>
+    <h2 class="h2 rv">Questions? <br>We're here.</h2>
+    <p class="lead rv">Ask about stock, shipping or other Gundam kits.</p>
+
+    <div class="contacts">
+      <div class="ct rv"><span>LINE</span><b>@baylo</b></div>
+      <a class="ct rv d1" href="mailto:hello@example.com"><span>Email</span><b>hello@example.com</b></a>
+      <div class="ct rv d2"><span>Facebook</span><b>Baylo</b></div>
+      <div class="ct rv d3"><span>Hours</span><b>Daily 10:00–20:00</b></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="w">
+    <span>© 2026 Baylo. Fan-made shop page.</span>
+    <span>Gundam is a trademark of its respective owners.</span>
+  </div>
+</footer>
+
+<script>
+// Fade sections in as they scroll into view
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+// Highlight the nav link for the section on screen
+const links = [...document.querySelectorAll('.links a')];
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+</script>
+</body>
+</html>
